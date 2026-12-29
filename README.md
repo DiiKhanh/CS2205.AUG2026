@@ -10,7 +10,7 @@
 | **Học viên** | Phạm Duy Khánh |
 | **Mã số học viên** | 26848096 |
 
-**[Xem video thuyết trình](https://youtu.be/Y2I9R39wlDw)** · [Đề cương nghiên cứu](CS2205-de-cuong.pdf) · [Slide thuyết trình](CS2205-slides.pdf) · [Poster A3](CS2205-poster.pdf)
+**[Xem video thuyết trình](https://youtu.be/Y2I9R39wlDw)** · [Đề cương nghiên cứu](CS2205.AUG2026.26848096.Proposal.pdf) · [Slide thuyết trình](CS2205.AUG2026.26848096.Slides.pdf) · [Poster A3](CS2205.AUG2026.26848096.Poster.pdf)
 
 Răng 46 và răng 36 là hai răng hàm lớn thứ nhất ở hai bên hàm dưới. Trên cùng một phim X-quang, nếu một răng có hình ảnh khác hẳn răng đối xứng, liệu sự khác biệt đó có giúp phát hiện bất thường? Nếu cả hai răng cùng có tổn thương, việc so sánh với răng cùng vị trí trên các phim khác có giúp ích thêm?
 
@@ -23,15 +23,15 @@ Răng 46 và răng 36 là hai răng hàm lớn thứ nhất ở hai bên hàm d�
 | Tài liệu | Nội dung |
 | --- | --- |
 | [Video thuyết trình](https://youtu.be/Y2I9R39wlDw) | Bối cảnh, câu hỏi nghiên cứu và cách kiểm chứng đề xuất |
-| [Đề cương PDF](CS2205-de-cuong.pdf) | Bìa, thông tin chung và 5 trang đề cương với quy tắc gán nhãn, công thức tính điểm và 12 tài liệu tham khảo |
-| [Bài trình bày PDF](CS2205-slides.pdf) | 10 slide. Slide 4 trình bày sơ đồ tổng thể, slide 6-8 mô tả dữ liệu, phương pháp và thiết kế thực nghiệm |
-| [Poster PDF](CS2205-poster.pdf) | Một trang A3 dọc, minh họa cách so sánh răng 46 với răng 36 và với các răng 46 trên phim khác |
+| [Đề cương PDF](CS2205.AUG2026.26848096.Proposal.pdf) | Bìa, thông tin chung và 5 trang đề cương với quy tắc gán nhãn, công thức tính điểm và 12 tài liệu tham khảo |
+| [Bài trình bày PDF](CS2205.AUG2026.26848096.Slides.pdf) | 10 slide. Slide 4 trình bày sơ đồ tổng thể, slide 6-8 mô tả dữ liệu, phương pháp và thiết kế thực nghiệm |
+| [Poster PDF](CS2205.AUG2026.26848096.Poster.pdf) | Một trang A3 dọc, minh họa cách so sánh răng 46 với răng 36 và với các răng 46 trên phim khác |
 
 ## Từ một phim X-quang đến điểm bất thường cho từng răng
 
 [![Sơ đồ mô tả cách định vị răng, trích xuất đặc trưng bằng AA-CLIP rồi kết hợp điểm văn bản, đối xứng và tham chiếu cho từng răng.](assets/tooth-aware-zsad.png)](assets/tooth-aware-zsad.png)
 
-*Hình 1 trong [đề cương](CS2205-de-cuong.pdf), trang 4 của PDF. Khung cam đánh dấu phần đề xuất. Ảnh X-quang minh họa lấy từ [DENTEX](https://arxiv.org/abs/2305.19112v2).*
+*Hình 1 trong [đề cương](CS2205.AUG2026.26848096.Proposal.pdf), trang 4 của PDF. Khung cam đánh dấu phần đề xuất. Ảnh X-quang minh họa lấy từ [DENTEX](https://arxiv.org/abs/2305.19112v2).*
 
 Bộ phát hiện trả về khung bao và số FDI của từng răng. Mỗi vùng ảnh được cắt với một khoảng lề cố định để giữ lại ngữ cảnh xung quanh. Mô hình **AA-CLIP** giữ nguyên trọng số trong suốt quá trình chấm điểm. Ba tín hiệu dưới đây cùng mô tả một răng theo ba cách khác nhau.
 
@@ -81,7 +81,7 @@ Các phương pháp đối chiếu gồm **WinCLIP, AnomalyCLIP và AA-CLIP** tr
 
 ## Tài liệu nền tảng
 
-Số thứ tự tương ứng với danh mục trong [đề cương đầy đủ](CS2205-de-cuong.pdf).
+Số thứ tự tương ứng với danh mục trong [đề cương đầy đủ](CS2205.AUG2026.26848096.Proposal.pdf).
 
 - **[2]** Du và cộng sự. *Prompting Vision-Language Models for Dental Notation Aware Abnormality Detection*. MICCAI 2024.
 - **[6]** Ma và cộng sự. *AA-CLIP: Enhancing Zero-Shot Anomaly Detection via Anomaly-Aware CLIP*. CVPR 2025.
