@@ -2,6 +2,14 @@
 
 *Tooth-Aware Zero-Shot Anomaly Detection in Panoramic Dental Radiographs*
 
+| Đồ án cuối kỳ | CS2205 - Phương pháp luận nghiên cứu khoa học |
+| --- | --- |
+| **Trường** | Đại học Công nghệ Thông tin, ĐHQG-HCM |
+| **Lớp** | CS2205.AUG2026 |
+| **Giảng viên** | PGS.TS. Lê Đình Duy |
+| **Học viên** | Phạm Duy Khánh |
+| **Mã số học viên** | 26848096 |
+
 **[Xem video thuyết trình](https://youtu.be/Y2I9R39wlDw)** · [Đề cương nghiên cứu](CS2205-de-cuong.pdf) · [Slide thuyết trình](CS2205-slides.pdf) · [Poster A3](CS2205-poster.pdf)
 
 Răng 46 và răng 36 là hai răng hàm lớn thứ nhất ở hai bên hàm dưới. Trên cùng một phim X-quang, nếu một răng có hình ảnh khác hẳn răng đối xứng, liệu sự khác biệt đó có giúp phát hiện bất thường? Nếu cả hai răng cùng có tổn thương, việc so sánh với răng cùng vị trí trên các phim khác có giúp ích thêm?
@@ -10,7 +18,7 @@ Răng 46 và răng 36 là hai răng hàm lớn thứ nhất ở hai bên hàm d�
 
 > **Phạm vi đồ án** · Đây là đề cương nghiên cứu cuối kỳ CS2205. Kho lưu trữ gồm tài liệu trình bày và kế hoạch thực nghiệm. Hai giả thuyết bên dưới đang chờ kiểm chứng. Chưa có mã nguồn mô hình hay kết quả thực nghiệm được công bố trong kho này.
 
-## Tài liệu và thông tin học phần
+## Tài liệu đồ án
 
 | Tài liệu | Nội dung |
 | --- | --- |
@@ -18,10 +26,6 @@ Răng 46 và răng 36 là hai răng hàm lớn thứ nhất ở hai bên hàm d�
 | [Đề cương PDF](CS2205-de-cuong.pdf) | Bìa, thông tin chung và 5 trang đề cương với quy tắc gán nhãn, công thức tính điểm và 12 tài liệu tham khảo |
 | [Bài trình bày PDF](CS2205-slides.pdf) | 10 slide. Slide 4 trình bày sơ đồ tổng thể, slide 6-8 mô tả dữ liệu, phương pháp và thiết kế thực nghiệm |
 | [Poster PDF](CS2205-poster.pdf) | Một trang A3 dọc, minh họa cách so sánh răng 46 với răng 36 và với các răng 46 trên phim khác |
-
-**Học viên** Phạm Duy Khánh · **Mã số học viên** 26848096<br>
-**Học phần** CS2205 - Phương pháp luận nghiên cứu khoa học · **Lớp** CS2205.AUG2026<br>
-**Giảng viên** PGS.TS. Lê Đình Duy · **Trường** Đại học Công nghệ Thông tin, ĐHQG-HCM
 
 ## Từ một phim X-quang đến điểm bất thường cho từng răng
 
